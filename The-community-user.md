@@ -1,0 +1,3 @@
+The community user is a 'bot' user that will be assigned as author to some of the content created automatically by the plugin (eg. imported tracks, autolink, etc).
+You will need to create manually that user and to give him the required capabilities.  The easiest way to do that is to give him the 'Author' role while creating/editing this user.
+If you don't know how to get the user ID, just edit that user in the admin.  You'll be able to get the user ID from the **?user_id=** parameter, in the address bar of your browser (eg. *.../wp-admin/user-edit.php?user_id=XXX&...*)
