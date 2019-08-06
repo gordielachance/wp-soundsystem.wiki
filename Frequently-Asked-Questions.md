@@ -4,7 +4,7 @@ The community user is a **bot user** that will be assigned as author to some of 
 
 You will need to **create manually** that user and to give him the required capabilities.  The easiest way to do that is to give him the _Author_ role while creating/editing this user in the Wordpress admin.
 
-To **get the user ID**, just edit that user in the admin.  You'll be able to get the user ID from the **?user_id=** parameter, in the address bar of your browser:
+To **get the user ID**, just edit that user in the admin.  You'll be able to get the user ID from the *user_id* parameter, in the address bar of your browser:
 > .../wp-admin/user-edit.php?user_id=**XXX**&...
 
 ### What is the difference between radios & playlists ?
