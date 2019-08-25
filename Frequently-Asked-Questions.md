@@ -1,6 +1,6 @@
-### What is the community user, and how can I create it ?
+### What is the import bot user, and how can I create it ?
 
-The community user is a **bot user** that will be assigned as author to some of the content created automatically by the plugin (eg. imported tracks, autolink, etc).
+The import bot is a **user** that will be assigned as author to some of the content created automatically by the plugin (eg. imported tracks, autolink, etc).
 
 You will need to **create manually** that user and to give him the required capabilities.  The easiest way to do that is to give him the _Author_ role while creating/editing this user in the Wordpress admin.
 
