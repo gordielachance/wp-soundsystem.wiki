@@ -1,11 +1,10 @@
-### What is the import bot user, and how can I create it ?
+### What is the import bot user ?
 
 The import bot is a **user** that will be assigned as author to some of the content created automatically by the plugin (eg. imported tracks, autolink, etc).
 
-You will need to **create manually** that user and to give him the required capabilities.  The easiest way to do that is to give him the _Author_ role while creating/editing this user in the Wordpress admin.
+It will be created when you activate the plugin.
 
-To **get the user ID**, just edit that user in the admin.  You'll be able to get the user ID from the *user_id* parameter, in the address bar of your browser:
-> .../wp-admin/user-edit.php?user_id=**XXX**&...
+This user requires some specific capabilities.  The easiest way to do that is to give him the _Author_ role while creating/editing this user in the Wordpress admin.
 
 ### What is the difference between radios & playlists ?
 
