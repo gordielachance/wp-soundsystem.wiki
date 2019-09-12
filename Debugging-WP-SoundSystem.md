@@ -6,4 +6,4 @@ Entries related to the plugin are prefixed with **[wpsstm]**.
 * For _radios_, there is a log created for each import.  Please check the **Debug log** tab of the _Tracklist Importer_ metabox.
 * If you [fill an issue](https://github.com/gordielachance/wp-soundsystem/issues), please give us all the required informations : 
     * plugin version
-    * PHP version of your server)
+    * PHP version of your server
