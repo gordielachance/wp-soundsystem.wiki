@@ -15,7 +15,7 @@ The way those selectors are formatted depends of the **Content-Type** of the doc
 >     * Title Selector
 >         * Path: `.title .description`
 
-    With HTML content, an extra _attribute selector_ field will be available after the _path selector_ (if you use CSS).
+With HTML content, an extra _attribute selector_ field will be available after the _path selector_ (if you use CSS).
 
 * **XML:** use an XPATH selector, for example:
 
