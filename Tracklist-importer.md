@@ -2,7 +2,7 @@
 
 Depending of the document imported, you will eventually need to fill manually some _selectors_ that will be used to fetch the tracks.
 
-The way those selectors re formatted depends of the **Content-Type** of the document :
+The way those selectors are formatted depends of the **Content-Type** of the document :
 
 * **HTML:** use a CSS (or an XPATH) selector, for example:
 
@@ -15,6 +15,7 @@ The way those selectors re formatted depends of the **Content-Type** of the docu
 >     * Title Selector
 >         * Path: `.title .description`
 
+With HTML content, an extra _attribute selector_ field will be available after the _path selector_ (if you use CSS).
 
 * **XML:** use an XPATH selector, for example:
 
