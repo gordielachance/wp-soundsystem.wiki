@@ -20,4 +20,9 @@ PS: The _WP SoundSystem plugin_ WILL work fine without API key. It just adds som
 
 ## Endpoints
 
-
+* `/importers` (no API key needed) : get a list of the available importers
+* `/importer` : get a single importer based on a `?url=` or on an importer `?slug=`
+* `/auth/token` get the token required to make an API request
+* `/auth/userdata` get datas on the current user
+* `/tracklist/import` import an URL and returns a [JSPF](http://www.xspf.org/jspf/) tracklist. `?url=` and `&options=` parameters.
+* `/track/links` gets the URLs of playable sources for a track. `?spotify_id=` parameter.
