@@ -1,8 +1,8 @@
 ## Advanced Settings
 
-Depending of the document imported, you will eventually need to fill manually some _selectors_ that will be used to fetch the tracks.
+Most of tracklists (from Spotify, Deezer, [XSPF](https://www.wikipedia.org/wiki/XSPF), and many more) will be imported without any user action, but some documents will require you to fill some settings that will be used to fetch the tracks.
 
-The way those selectors are formatted depends of the **Content-Type** of the document :
+You will need to fill selectors for [HTML](https://www.wikipedia.org/wiki/Hypertext_Markup_Language),[JSON](https://www.wikipedia.org/wiki/Hypertext_Markup_Language) and [XML](https://www.wikipedia.org/wiki/XML) documents, and the way those selectors are formatted depends of their **Content-Type**.  
 
 * **HTML:** use a CSS (or an XPATH) selector, for example:
 
