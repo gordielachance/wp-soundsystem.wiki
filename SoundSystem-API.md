@@ -1,10 +1,10 @@
-Alongside with the [WP SoundSystem](https://www.spiff-radio.org/p?=287854) plugin, an [API](https://github.com/gordielachance/wp-soundsystem-api-ror) has been developed in Ruby.
+Alongside with the [WP SoundSystem](https://www.spiff-radio.org/wordpress-soundsystem-plugin/) plugin, an [API](https://github.com/gordielachance/wp-soundsystem-api-ror) has been developed in Ruby.
 
 It was originally built to add a **tracklist importer** feature to the WP SoundSystem plugin, by getting standardized datas from various music services like Spotify, Last.fm, Musicbrainz, and many more – it even works with your own CSS selectors !
 
 It is also used by the plugin to **get playable audio sources automatically** for a track (Youtube, Soundcloud, …), etc.
 
-If you have installed the [WP SoundSystem](https://www.spiff-radio.org/p?=287854) plugin, or if you are developing a music app, you definitely want to get an API key !
+If you have installed the [WP SoundSystem](https://www.spiff-radio.org/wordpress-soundsystem-plugin/) plugin, or if you are developing a music app, you definitely want to get an API key !
 
 It took a huge amount of time to develop both the API and the plugin.
 While the WP SoundSystem plugin is free, this API isn’t: it is a way to try to monetize all the work done, to keep the project alive.
@@ -21,8 +21,8 @@ PS: The _WP SoundSystem plugin_ WILL work fine without API key. It just adds som
 ## Endpoints
 
 * `/importers` (no auth needed) : get a list of the available importers
-* `/importer` (no auth needed) : get a single importer based on a `?url=` or on an importer `?slug=`
+* `/importer` (no auth needed) : get a single importer.  Parameters : `url` or `slug`
 * `/auth/token` get the token required to make an API request
 * `/auth/userdata` get datas on the current user
-* `/tracklist/import` import an URL and returns a [JSPF](http://www.xspf.org/jspf/) tracklist. `?url=` and `&options=` parameters.
-* `/track/links` gets the URLs of playable sources for a track. `?spotify_id=` parameter.
+* `/tracklist/import` import an URL and returns a [JSPF](http://www.xspf.org/jspf/) tracklist. Parameters : `url`; optionnals parameters: options`
+* `/track/links` gets the URLs of playable sources for a track. Parameters : `spotify_id`
