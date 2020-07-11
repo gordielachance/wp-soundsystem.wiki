@@ -1,3 +1,12 @@
+## Importers
+We do support importing tracklists from various services including Spotify, Last.fm, Deezer, Musicbrainz...  
+They all have some specificities and limitations.
+
+**Spotify**
+
+Imports are limited to 100 tracks.  
+It _is_ technically possible to import all tracks but this would require some development.
+
 ## Advanced Settings
 
 Most of tracklists (from Spotify, Deezer, [XSPF](https://www.wikipedia.org/wiki/XSPF), and many more) will be imported without any user action, but some documents will require you to fill some settings that will be used to fetch the tracks.
