@@ -5,7 +5,7 @@ They all have some specificities and limitations.
 **Spotify**
 
 Imports are limited to 100 tracks.  
-It _is_ technically possible to import all tracks but this would require some development.
+It _is_ technically possible to import all tracks but this would require some work.
 
 ## Advanced Settings
 
