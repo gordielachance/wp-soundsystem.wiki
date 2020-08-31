@@ -1,3 +1,13 @@
+## How to import a tracklist ?
+
+WP Soundsystem can import a remote playlist and even keep it synced with its source - which might be very interesting for radios, for instance.
+You might find this difficult to accomplish on the first time, but in fact it's quite easy.
+
+* go to **music > radios > add new**.
+* in the **tracklist importer** metabox, paste the URL of your playlist, then save the post.  _Note that importing remote playlists requires a premium account.  Free users can still import local files._
+* when reloading, your tracklist should be imported.
+* If you don't need the radio features (stay synced with te remote source), you can now convert the radio to a _static_ playlist by clicking the **stop sync** button under the tracklist header of the radio.
+
 ## Importers
 We do support importing tracklists from various services including Spotify, Last.fm, Deezer, Musicbrainz...  
 They all have some specificities and limitations.
