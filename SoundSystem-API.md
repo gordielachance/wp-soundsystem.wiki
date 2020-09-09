@@ -9,7 +9,7 @@ If you have installed the [WP SoundSystem](https://www.spiff-radio.org/wordpress
 It took a huge amount of time to develop both the API and the plugin.
 While the WP SoundSystem plugin is free, this API isn’t: it is a way to try to monetize all the work done, to keep the project alive.
 
-The actual price is **5$/month or 50$/year**.
+The actual price is **50$/year**.
 Test it first! Get a **free demo day** by giving the plugin a rating on [wordpress.org](https://wordpress.org/support/plugin/wp-soundsystem/reviews/).
 
 By buying an API key, you **do** understand that some features of this API depend on external services, and might stop or evolve.  
