@@ -32,10 +32,11 @@ PS: The _WP SoundSystem plugin_ WILL work fine without API key. It just adds som
 
 ### V2
 
-* `/importers` (no auth needed) : get a list of the available importers
-* `/importer` (no auth needed) : get a single importer.  Parameters : `url` or `slug`. Can  be used to test if a tracklist URL is supported for import.
-* `/auth/token` get the token required to make an API request
-* `/auth/userdata` get datas on the current user
-* `/tracklist/import` import an URL and returns a [JSPF](http://www.xspf.org/jspf/) tracklist. Parameters : `url`; optionnals parameters: `options`.
-The _pagination_ property received here can be sent back as an option to the endpoint to get tracks from the next page.
-* `/track/links` gets the URLs of playable sources for a track. Parameters : `spotify_id`
+* `v2/importers` _GET_ (no auth needed) : Get a list of the available importers
+* `v2/importer` _GET_ (no auth needed) : Get a single importer.  Parameters : `url`.  Can  be used to test if a tracklist URL is supported for import.
+* `v2/auth/token` _POST_ Get the token required to make an API request
+* `v2/auth/userdata` _GET_ Get datas on the current user
+* `v2/tracklist/import` _GET_ Import an URL and returns a [JSPF](http://www.xspf.org/jspf/) tracklist. Parameters : `url`; optionnals parameters: `options`.
+The _pagination_ property received in the results can be sent back as an option to the endpoint to get tracks from the next page.
+* `v2/track/search` _POST_ Returns a JSPF track from another music service. Parameters : `track` ([jspf](http://www.xspf.org/jspf/)), service (musicbrainz|spotify)
+* `v2/track/links` _POST_ Returns some links for this track, including Spotify URL, etc. Parameters : `track` ([jspf](http://www.xspf.org/jspf/))
